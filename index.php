@@ -1,10 +1,15 @@
 <?php
 
-// Comment these lines to hide errors
-error_reporting(E_ALL);
-ini_set('display_errors', 1);
+require __DIR__ . '/vendor/autoload.php';
 
-require __DIR__ . '/includes/config.php';
-require __DIR__ . '/includes/functions.php';
+$logger = new \Monolog\Logger('efactor-test');
+$logger->pushHandler(new \Monolog\Handler\NullHandler());
+$logger->info('Composer deployment successful');
 
-init();
+echo '<h1>EFACTOR Composer Deployment</h1>';
+echo '<h2 style="color:green">SUCCESS - Composer dependencies loaded</h2>';
+echo '<p>PHP Version: ' . PHP_VERSION . '</p>';
+echo '<p>Monolog Version: ' .
+    \Composer\InstalledVersions::getPrettyVersion('monolog/monolog') . '</p>';
+echo '<p>Composer Autoload: Working</p>';
+echo '<p>Monolog Logger: Working</p>';
