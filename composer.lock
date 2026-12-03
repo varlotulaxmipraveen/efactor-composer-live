@@ -1,0 +1,268 @@
+{
+    "_readme": [
+        "This file locks the dependencies of your project to a known state",
+        "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
+        "This file is @generated automatically"
+    ],
+    "content-hash": "b8791cf03fd76b2ab73811f4b51857f4",
+    "packages": [
+        {
+            "name": "monolog/monolog",
+            "version": "3.13.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/Seldaek/monolog.git",
+                "reference": "1f5f55bb4a9a230ff6d8a4ceccea31d10b0142ac"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/Seldaek/monolog/zipball/1f5f55bb4a9a230ff6d8a4ceccea31d10b0142ac",
+                "reference": "1f5f55bb4a9a230ff6d8a4ceccea31d10b0142ac",
+                "shasum": ""
+            },
+            "require": {
+                "php": ">=8.1",
+                "psr/log": "^2.0 || ^3.0"
+            },
+            "provide": {
+                "psr/log-implementation": "3.0.0"
+            },
+            "require-dev": {
+                "aws/aws-sdk-php": "^3.0",
+                "doctrine/couchdb": "~1.0@dev",
+                "elasticsearch/elasticsearch": "^7 || ^8",
+                "ext-json": "*",
+                "graylog2/gelf-php": "^1.4.2 || ^2.0",
+                "guzzlehttp/guzzle": "^7.4.5",
+                "guzzlehttp/psr7": "^2.2",
+                "mongodb/mongodb": "^1.8 || ^2.0",
+                "php-amqplib/php-amqplib": "~2.4 || ^3",
+                "php-console/php-console": "^3.1.8",
+                "phpstan/phpstan": "^2",
+                "phpstan/phpstan-deprecation-rules": "^2",
+                "phpstan/phpstan-strict-rules": "^2",
+                "phpunit/phpunit": "^10.5.17 || ^11.0.7",
+                "predis/predis": "^1.1 || ^2",
+                "psr/clock": "^1.0",
+                "rollbar/rollbar": "^4.0",
+                "ruflin/elastica": "^7 || ^8",
+                "symfony/mailer": "^5.4 || ^6",
+                "symfony/mime": "^5.4 || ^6"
+            },
+            "suggest": {
+                "aws/aws-sdk-php": "Allow sending log messages to AWS services like DynamoDB",
+                "doctrine/couchdb": "Allow sending log messages to a CouchDB server",
+                "elasticsearch/elasticsearch": "Allow sending log messages to an Elasticsearch server via official client",
+                "ext-amqp": "Allow sending log messages to an AMQP server (1.0+ required)",
+                "ext-curl": "Required to send log messages using the IFTTTHandler, the LogglyHandler, the SendGridHandler, the SlackWebhookHandler or the TelegramBotHandler",
+                "ext-mbstring": "Allow to work properly with unicode symbols",
+                "ext-mongodb": "Allow sending log messages to a MongoDB server (via driver)",
+                "ext-openssl": "Required to send log messages using SSL",
+                "ext-sockets": "Allow sending log messages to a Syslog server (via UDP driver)",
+                "graylog2/gelf-php": "Allow sending log messages to a GrayLog2 server",
+                "mongodb/mongodb": "Allow sending log messages to a MongoDB server (via library)",
+                "php-amqplib/php-amqplib": "Allow sending log messages to an AMQP server using php-amqplib",
+                "psr/clock": "Required to pass a clock to the Logger and control the timestamp of log records",
+                "rollbar/rollbar": "Allow sending log messages to Rollbar",
+                "ruflin/elastica": "Allow sending log messages to an Elastic Search server"
+            },
+            "type": "library",
+            "extra": {
+                "branch-alias": {
+                    "dev-main": "3.x-dev"
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Monolog\\": "src/Monolog"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Jordi Boggiano",
+                    "email": "j.boggiano@seld.be",
+                    "homepage": "https://seld.be"
+                }
+            ],
+            "description": "Sends your logs to files, sockets, inboxes, databases and various web services",
+            "homepage": "https://github.com/Seldaek/monolog",
+            "keywords": [
+                "log",
+                "logging",
+                "psr-3"
+            ],
+            "support": {
+                "issues": "https://github.com/Seldaek/monolog/issues",
+                "source": "https://github.com/Seldaek/monolog/tree/3.13.0"
+            },
+            "funding": [
+                {
+                    "url": "https://github.com/Seldaek",
+                    "type": "github"
+                },
+                {
+                    "url": "https://tidelift.com/funding/github/packagist/monolog/monolog",
+                    "type": "tidelift"
+                }
+            ],
+            "time": "2026-11-16T10:43:05+00:00",
+            "published-time": "2026-11-16T10:45:37+00:00"
+        },
+        {
+            "name": "psr/log",
+            "version": "3.0.2",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/php-fig/log.git",
+                "reference": "f16e1d5863e37f8d8c2a01719f5b34baa2b714d3"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/php-fig/log/zipball/f16e1d5863e37f8d8c2a01719f5b34baa2b714d3",
+                "reference": "f16e1d5863e37f8d8c2a01719f5b34baa2b714d3",
+                "shasum": ""
+            },
+            "require": {
+                "php": ">=8.0.0"
+            },
+            "type": "library",
+            "extra": {
+                "branch-alias": {
+                    "dev-master": "3.x-dev"
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Psr\\Log\\": "src"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "PHP-FIG",
+                    "homepage": "https://www.php-fig.org/"
+                }
+            ],
+            "description": "Common interface for logging libraries",
+            "homepage": "https://github.com/php-fig/log",
+            "keywords": [
+                "log",
+                "psr",
+                "psr-3"
+            ],
+            "support": {
+                "source": "https://github.com/php-fig/log/tree/3.0.2"
+            },
+            "time": "2024-09-11T13:17:53+00:00",
+            "published-time": "2024-09-11T13:21:14+00:00"
+        }
+    ],
+    "packages-dev": [],
+    "aliases": [],
+    "minimum-stability": "stable",
+    "stability-flags": {},
+    "prefer-stable": false,
+    "prefer-lowest": false,
+    "platform": {
+        "php": "^8.3"
+    },
+    "platform-dev": {},
+    "platform-overrides": {
+        "ext-bz2": "8.3.36",
+        "ext-calendar": "8.3.36",
+        "ext-ctype": "8.3.36",
+        "ext-curl": "8.3.36",
+        "ext-date": "8.3.36",
+        "ext-dba": "8.3.36",
+        "ext-dom": "8.3.36",
+        "ext-enchant": "8.3.36",
+        "ext-exif": "8.3.36",
+        "ext-ffi": "8.3.36",
+        "ext-fileinfo": "8.3.36",
+        "ext-filter": "8.3.36",
+        "ext-ftp": "8.3.36",
+        "ext-gd": "8.3.36",
+        "ext-gettext": "8.3.36",
+        "ext-gmp": "8.3.36",
+        "ext-hash": "8.3.36",
+        "ext-iconv": "8.3.36",
+        "ext-imap": "8.3.36",
+        "ext-intl": "8.3.36",
+        "ext-json": "8.3.36",
+        "ext-ldap": "8.3.36",
+        "ext-libxml": "8.3.36",
+        "ext-mbstring": false,
+        "ext-mysqli": "8.3.36",
+        "ext-mysqlnd": "8.3.36",
+        "ext-odbc": "8.3.36",
+        "ext-opcache": "8.3.36",
+        "ext-openssl": "8.3.36",
+        "ext-pcntl": "8.3.36",
+        "ext-pcre": "8.3.36",
+        "ext-pdo": "8.3.36",
+        "ext-pdo_mysql": "8.3.36",
+        "ext-pdo_odbc": "8.3.36",
+        "ext-pdo_pgsql": "8.3.36",
+        "ext-pdo_sqlite": "8.3.36",
+        "ext-pgsql": "8.3.36",
+        "ext-phar": "8.3.36",
+        "ext-posix": "8.3.36",
+        "ext-random": "8.3.36",
+        "ext-readline": "8.3.36",
+        "ext-reflection": "8.3.36",
+        "ext-session": "8.3.36",
+        "ext-shmop": "8.3.36",
+        "ext-simplexml": "8.3.36",
+        "ext-snmp": "8.3.36",
+        "ext-soap": "8.3.36",
+        "ext-sockets": "8.3.36",
+        "ext-sodium": "8.3.36",
+        "ext-spl": "8.3.36",
+        "ext-sqlite3": "8.3.36",
+        "ext-sysvmsg": "8.3.36",
+        "ext-sysvsem": "8.3.36",
+        "ext-sysvshm": "8.3.36",
+        "ext-tidy": "8.3.36",
+        "ext-tokenizer": "8.3.36",
+        "ext-xml": "8.3.36",
+        "ext-xmlreader": "8.3.36",
+        "ext-xmlwriter": "8.3.36",
+        "ext-xsl": "8.3.36",
+        "ext-zip": "1.22.8",
+        "ext-zlib": "8.3.36",
+        "lib-bz2": "1.0.8",
+        "lib-curl": "7.76.1",
+        "lib-curl-libssh": "0.10.4",
+        "lib-curl-openssl": "3.5.5",
+        "lib-curl-zlib": "1.2.11",
+        "lib-date-timelib": "2022.14",
+        "lib-fileinfo-libmagic": "543",
+        "lib-gd": "2.3.3",
+        "lib-iconv": "2.34",
+        "lib-icu": "74.2",
+        "lib-icu-cldr": "44.1",
+        "lib-icu-unicode": "15.1.0",
+        "lib-icu-zoneinfo": "2023.3",
+        "lib-libxml": "2.9.13",
+        "lib-libxslt": false,
+        "lib-libxslt-libxml": false,
+        "lib-mbstring-libmbfl": false,
+        "lib-mbstring-oniguruma": false,
+        "lib-openssl": "3.5.5",
+        "lib-pcre": "10.40",
+        "lib-pcre-unicode": "14.0.0",
+        "lib-zip-libzip": "1.12.1",
+        "lib-zlib": "1.2.11",
+        "php": "8.3.36",
+        "php-64bit": "8.3.36",
+        "php-ipv6": "8.3.36"
+    },
+    "plugin-api-version": "2.11.0"
+}
